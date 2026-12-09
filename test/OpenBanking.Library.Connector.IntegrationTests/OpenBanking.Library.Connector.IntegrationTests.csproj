@@ -9,25 +9,21 @@
         <Copyright>Finnovation Labs Limited and Contributors</Copyright>
         <Company>Finnovation Labs Limited</Company>
         <IsPackable>false</IsPackable>
-        <DisableTestingPlatformServerCapability>true</DisableTestingPlatformServerCapability>
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="FsCheck.Xunit.v3" Version="3.3.4"/>
-        <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.12"/>
-        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.9.0"/>
+        <PackageReference Include="FsCheck.Xunit.v3" Version="3.6.0"/>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.16"/>
+        <!-- Not needed by Microsoft.Testing.Platform but kept for Rider test discovery (see RIDER-129745) -->
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0"/>
         <PackageReference Include="NSubstitute" Version="6.2.0"/>
         <PackageReference Include="NSubstitute.Analyzers.CSharp" Version="1.0.17">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
         <PackageReference Include="RichardSzalay.MockHttp" Version="7.1.0"/>
-        <PackageReference Include="WireMock.Net" Version="2.16.0"/>
-        <PackageReference Include="xunit.v3" Version="3.2.2"/>
-        <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
-            <PrivateAssets>all</PrivateAssets>
-            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-        </PackageReference>
+        <PackageReference Include="WireMock.Net" Version="2.36.0"/>
+        <PackageReference Include="xunit.v3" Version="4.0.4"/>
     </ItemGroup>
 
     <ItemGroup>
