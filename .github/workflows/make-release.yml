@@ -64,7 +64,7 @@ jobs:
       configuration: Release
 
   build-and-push-image:
-    needs: [validate, test]
+    needs: [ validate, test ]
     runs-on: ubuntu-latest
 
     permissions:
@@ -131,7 +131,7 @@ jobs:
           cache-to: type=gha,mode=max
 
   tag-and-release:
-    needs: [validate, build-and-push-image]
+    needs: [ validate, build-and-push-image ]
     runs-on: ubuntu-latest
 
     permissions:
